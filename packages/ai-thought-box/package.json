@@ -1,6 +1,6 @@
 {
 	"name": "@tailwolf-ui/ai-thought-box",
-	"version": "0.1.0",
+	"version": "1.0.0",
 	"description": "Snappy, zero-bloat (<4 KB), accessible React + Tailwind AI thinking, reasoning trace, and agent tool-call box with 6 AI-inspired themes and live stopwatch.",
 	"license": "MIT",
 	"author": "Manoj <https://github.com/manojspro>",
