@@ -1,6 +1,6 @@
 {
 	"name": "@tailwolf-ui/smooth-stream-md",
-	"version": "0.1.0",
+	"version": "1.0.0",
 	"description": "Flicker-free, XSS-safe, zero-bloat (<8 KB) React + Tailwind AI streaming Markdown renderer with 6 AI-inspired themes, code copy buttons, and smart auto-scroll.",
 	"license": "MIT",
 	"author": "Manoj <https://github.com/manojspro>",

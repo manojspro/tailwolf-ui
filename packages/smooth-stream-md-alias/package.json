@@ -1,6 +1,6 @@
 {
 	"name": "smooth-stream-md",
-	"version": "0.1.0",
+	"version": "1.0.0",
 	"description": "Convenient alias for @tailwolf-ui/smooth-stream-md — Zero-bloat (<8 KB) React + Tailwind AI streaming Markdown renderer.",
 	"license": "MIT",
 	"author": "Manoj <https://github.com/manojspro>",
