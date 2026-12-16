@@ -4,3 +4,4 @@ allowBuilds:
   esbuild: false
 minimumReleaseAgeExclude:
   - "@tailwolf-ui/smooth-stream-md@0.1.0"
+  - "@tailwolf-ui/ai-prompt-box@0.1.0"

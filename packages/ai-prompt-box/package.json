@@ -1,6 +1,6 @@
 {
 	"name": "@tailwolf-ui/ai-prompt-box",
-	"version": "0.1.0",
+	"version": "1.0.0",
 	"description": "Zero-bloat (<6 KB) React + Tailwind AI chat prompt bar with auto-grow, file paste chips, /slash commands, Stop button & 6 AI themes. 0 deps.",
 	"license": "MIT",
 	"author": "Manoj <https://github.com/manojspro>",

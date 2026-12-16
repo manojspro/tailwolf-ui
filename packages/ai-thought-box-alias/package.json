@@ -1,6 +1,6 @@
 {
 	"name": "ai-thought-box",
-	"version": "1.0.0",
+	"version": "2.0.0",
 	"description": "Convenient alias for @tailwolf/ai-thought-box - Zero-bloat (<4 KB) React + Tailwind AI thinking, reasoning trace, and agent tool-call box.",
 	"license": "MIT",
 	"author": "Manoj <https://github.com/manojspro>",
