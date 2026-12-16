@@ -1,5 +1,11 @@
 # @tailwolf-ui/smooth-stream-md
 
+## 1.0.1
+
+### Patch Changes
+
+- Add missing `README.md` files to `@tailwolf-ui/smooth-stream-md` and `smooth-stream-md` npm packages.
+
 ## 1.0.0
 
 ### Major Changes
