@@ -215,6 +215,27 @@ importers:
         specifier: ^5.1.2
         version: 5.1.2(@types/node@26.6.11)(@vitest/coverage-v8@5.1.2)(jsdom@31.0.1)(vite@8.4.1(@types/node@26.6.11)(esbuild@0.28.2)(yaml@2.9.1))
 
+  packages/ai-prompt-box:
+    dependencies:
+      react:
+        specifier: ^18.0.0 || ^19.0.0
+        version: 19.3.1
+      react-dom:
+        specifier: ^18.0.0 || ^19.0.0
+        version: 19.3.1(react@19.3.1)
+
+  packages/ai-prompt-box-alias:
+    dependencies:
+      '@tailwolf-ui/ai-prompt-box':
+        specifier: workspace:^
+        version: link:../ai-prompt-box
+      react:
+        specifier: ^18.0.0 || ^19.0.0
+        version: 19.3.1
+      react-dom:
+        specifier: ^18.0.0 || ^19.0.0
+        version: 19.3.1(react@19.3.1)
+
   packages/ai-thought-box:
     dependencies:
       react:
