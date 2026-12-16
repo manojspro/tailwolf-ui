@@ -30,11 +30,12 @@ Drop TailWolf in standalone—or **pair it effortlessly alongside** Radix UI, sh
 
 ## Published Packages in the Pack
 
-| Package                                                        | Version            | Min + Gzip    | Runtime Deps                  | Purpose                                                                                                                     |
-| :------------------------------------------------------------- | :----------------- | :------------ | :---------------------------- | :-------------------------------------------------------------------------------------------------------------------------- |
-| [`@tailwolf-ui/ai-thought-box`](./packages/ai-thought-box)     | `0.1.0`            | **`3.80 KB`** | `0`                           | Collapsible AI thinking/reasoning trace & agent tool-call box with 6 AI-inspired themes and live stopwatch                  |
-| [`ai-thought-box`](./packages/ai-thought-box-alias)            | `0.1.0`            | **`0.11 KB`** | `@tailwolf-ui/ai-thought-box` | Short-name npm alias re-exporting `@tailwolf-ui/ai-thought-box` with zero duplicated code                                   |
-| [`@tailwolf-ui/smooth-stream-md`](./packages/smooth-stream-md) | `smooth-stream-md` | `7.74 KB`     | `0`                           | Flicker-free, XSS-safe AI streaming Markdown renderer with 6 matching AI themes, code copy button, and `useSmartAutoScroll` | [Playground](https://tailwolf.pages.dev/components/smooth-stream-md) |
+| Package                                                        | Version            | Min + Gzip    | Runtime Deps                  | Purpose                                                                                                                                    |
+| :------------------------------------------------------------- | :----------------- | :------------ | :---------------------------- | :----------------------------------------------------------------------------------------------------------------------------------------- |
+| [`@tailwolf-ui/ai-thought-box`](./packages/ai-thought-box)     | `0.1.0`            | **`3.80 KB`** | `0`                           | Collapsible AI thinking/reasoning trace & agent tool-call box with 6 AI-inspired themes and live stopwatch                                 |
+| [`ai-thought-box`](./packages/ai-thought-box-alias)            | `0.1.0`            | **`0.11 KB`** | `@tailwolf-ui/ai-thought-box` | Short-name npm alias re-exporting `@tailwolf-ui/ai-thought-box` with zero duplicated code                                                  |
+| [`@tailwolf-ui/smooth-stream-md`](./packages/smooth-stream-md) | `smooth-stream-md` | `7.74 KB`     | `0`                           | Flicker-free, XSS-safe AI streaming Markdown renderer with 6 matching AI themes, code copy button, and `useSmartAutoScroll`                | [Playground](https://tailwolf.pages.dev/components/smooth-stream-md) |
+| [`@tailwolf-ui/ai-prompt-box`](./packages/ai-prompt-box)       | `ai-prompt-box`    | `5.91 KB`     | `0`                           | Auto-growing, iOS/IME-safe AI chat prompt bar with screenshot paste chips, `/slash` commands, Send-to-Stop controls & 6 matching AI themes | [Playground](https://tailwolf.pages.dev/components/ai-prompt-box)    |
 
 ---
 
