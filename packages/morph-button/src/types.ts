@@ -61,7 +61,10 @@ export type MorphButtonLabels = Partial<
 
 /** Public props for `<MorphButton/>`. */
 export interface MorphButtonProps
-	extends Omit<ButtonHTMLAttributes<HTMLButtonElement>, "onClick" | "onError"> {
+	extends Omit<
+		ButtonHTMLAttributes<HTMLButtonElement>,
+		"onClick" | "onError" | "onCopy"
+	> {
 	/** Controlled status override. Leave undefined for smart auto-managed mode. */
 	readonly status?: MorphButtonStatus;
 	/** Called when the button transitions between states in uncontrolled mode. */
