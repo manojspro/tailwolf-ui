@@ -1,6 +1,6 @@
 {
 	"name": "morph-button",
-	"version": "0.1.0",
+	"version": "1.0.0",
 	"description": "Convenient alias for @tailwolf-ui/morph-button — Lightweight (<3.5 KB) pure-CSS animated React + Tailwind button with 5s Undo. 0 deps.",
 	"license": "MIT",
 	"author": "Manoj <https://github.com/manojspro>",
