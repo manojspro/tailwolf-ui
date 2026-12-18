@@ -1,23 +1,33 @@
-# @tailwolf-ui/ai-thought-box
+# ai-thought-box
 
-Part of **[TailWolf UI](https://tailwolf.pages.dev)** — _"The Lightweight, Zero-Bloat React + Tailwind UI Pack for the AI Era."_
+Short-name alias for [`@tailwolf-ui/ai-thought-box`](https://www.npmjs.com/package/@tailwolf-ui/ai-thought-box) — zero-bloat (`3.80 KB` min+gzip, `0` runtime deps) React + Tailwind AI reasoning & thinking accordion with a hydration-safe stopwatch and **6 AI-inspired themes** (`claude`, `chatgpt`, `gemini`, `deepseek`, `perplexity`, `minimal`).
 
-Zero-dependency, **3.80 KB min+gzip**, accessible React + Tailwind collapsible **AI Thinking / Reasoning Trace** & agent tool-call box — complete with **6 AI-inspired visual themes**, a hydration-safe live stopwatch, streaming auto-open/auto-collapse, and pure CSS Grid smooth animations (zero Framer Motion, zero Lucide bloat).
+Part of **[TailWolf UI](https://tailwolf.pages.dev)**.
 
-[![npm version](https://img.shields.io/npm/v/@tailwolf-ui/ai-thought-box.svg)](https://www.npmjs.com/package/@tailwolf-ui/ai-thought-box)
-[![bundle size](https://img.shields.io/bundlephobia/minzip/@tailwolf-ui/ai-thought-box)](https://bundlephobia.com/package/@tailwolf-ui/ai-thought-box)
-[![CI](https://github.com/manojspro/tailwolf-ui/actions/workflows/ci.yml/badge.svg)](https://github.com/manojspro/tailwolf-ui/actions/workflows/ci.yml)
-[![license](https://img.shields.io/npm/l/@tailwolf-ui/ai-thought-box.svg)](./LICENSE)
+## Why Install?
 
-- **Live 6-Theme Interactive Playground & Docs:** [https://tailwolf.pages.dev/components/ai-thought-box](https://tailwolf.pages.dev/components/ai-thought-box)
-- **Short npm Alias:** [`ai-thought-box`](https://www.npmjs.com/package/ai-thought-box) (`0.11 KB` thin re-export)
+- **Identical exports, zero duplicate code:** Thin re-export wrapper around `@tailwolf-ui/ai-thought-box`.
+- **Drop-in standalone:** No Radix, no Framer Motion, no Lucide, no shadcn/ui lock-in.
+- **Pairs with the 3-Piece AI Chat Trio (`17.45 KB` total):** Use alongside `smooth-stream-md` and `ai-prompt-box`.
 
-Works with **React 18 & 19**, **Next.js (App Router & Pages Router)**, **Vite**, **Remix / React Router**, **Astro**, and **Tailwind CSS v3 & v4**.
-
----
-
-## Install
+## Install & Quick Start
 
 ```bash
-pnpm add @tailwolf-ui/ai-thought-box
+pnpm add ai-thought-box
 ```
+
+```tsx
+import { AiThoughtBox } from "ai-thought-box";
+
+<AiThoughtBox status="thinking" theme="claude">
+	Analyzing your prompt and checking edge cases...
+</AiThoughtBox>;
+```
+
+## Links
+
+- **Live Playground & 6-Theme Customizer:** https://tailwolf.pages.dev/components/ai-thought-box
+- **Main Scoped Package & Full Docs:** https://www.npmjs.com/package/@tailwolf-ui/ai-thought-box
+- **Copy-Paste Registry JSON:** https://tailwolf.pages.dev/r/ai-thought-box.json
+
+_TailWolf UI is an independent open-source project and is not affiliated with Tailwind Labs Inc., OpenAI, Anthropic, Google, DeepSeek, or Perplexity._

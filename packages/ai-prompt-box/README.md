@@ -1,6 +1,6 @@
-# AiPromptBox — The Snappiest Zero-Bloat AI Chat Input with 6 AI Themes including Claude, ChatGPT & Gemini
+# AiPromptBox — The Snappiest Zero-Bloat (`5.91 KB`) AI Chat Input with 6 AI Themes including Claude, ChatGPT & Gemini
 
-Auto-growing input, screenshot paste chips, `/slash` commands, and Send-to-Stop controls — in 6 swappable AI themes with **0 dependencies** (`5.91 KB` min+gzip).
+Auto-growing input, screenshot paste chips, `/slash` commands, and Send-to-Stop controls — in **6 swappable AI themes** with **`0` runtime dependencies** (`5.91 KB` min+gzip).
 
 Part of **[TailWolf UI](https://tailwolf.pages.dev)** — Lightweight, Zero-Bloat React + Tailwind UI Pack for the AI Era.
 
@@ -8,29 +8,48 @@ Part of **[TailWolf UI](https://tailwolf.pages.dev)** — Lightweight, Zero-Bloa
 [![bundle size](https://img.shields.io/bundlephobia/minzip/@tailwolf-ui/ai-prompt-box)](https://bundlephobia.com/package/@tailwolf-ui/ai-prompt-box)
 [![license](https://img.shields.io/npm/l/@tailwolf-ui/ai-prompt-box.svg)](./LICENSE)
 
-- **Live Playground & 3-Piece AI Chat Trio Demo:** https://tailwolf.pages.dev/components/ai-prompt-box
+- **Live 3-Piece AI Chat Trio Playground:** [https://tailwolf.pages.dev/components/ai-prompt-box](https://tailwolf.pages.dev/components/ai-prompt-box)
+- **Copy-Paste Registry JSON:** [https://tailwolf.pages.dev/r/ai-prompt-box.json](https://tailwolf.pages.dev/r/ai-prompt-box.json)
+- **AI / Vibe-Coding Docs (`llms.txt`):** [https://tailwolf.pages.dev/llms/components/ai-prompt-box.txt](https://tailwolf.pages.dev/llms/components/ai-prompt-box.txt)
 - **Short Alias Package:** `ai-prompt-box` (identical exports)
 - **Works With:** React 18 & 19, Next.js (App Router & Pages Router), Vite, Remix / React Router, Astro, and Tailwind CSS v3 & v4.
 
 ---
 
-## Why `AiPromptBox`?
+## Why Install `@tailwolf-ui/ai-prompt-box`?
 
-Building a real AI chat input from scratch looks easy until you hit iOS Safari auto-zoom bugs, broken Hindi/Japanese/Chinese IME `Enter` sends, leaking `URL.createObjectURL` screenshot previews, and clunky `/slash` menus—while heavy chat UI kits easily add **40–150+ KB** of Radix, Floating UI, Framer Motion, and icon dependencies.
+Building a production AI chat input looks simple until you hit iOS Safari auto-zoom bugs, broken Hindi/Japanese/Chinese IME `Enter` sends, leaking `URL.createObjectURL` screenshot previews, and clunky `/slash` menus—while heavy chat UI kits easily add **40–150+ KB** of Radix, Floating UI, Framer Motion, and icon dependencies.
 
-`@tailwolf-ui/ai-prompt-box` solves all of it in **`5.91 KB` min+gzip** with **`0` runtime dependencies**:
+- **`5.91 KB` min+gzip, `0` runtime dependencies** — zero Radix, zero Floating UI, zero Lucide, zero Framer Motion.
+- **iOS Anti-Zoom + IME Composition Guard** — `16px` mobile sizing (`text-base sm:text-sm`) prevents iOS focus zoom; `isComposing` / `keyCode === 229` prevents accidental submits for Hindi, Japanese, Chinese, and Korean keyboards.
+- **Send ↔ Stop Streaming State Machine** — `status="streaming"` morphs Send into Stop (`onStop`) while letting users keep drafting their next message.
+- **Memory-Safe Attachments** — clipboard screenshot paste, drag-and-drop, and file picker with `maxFiles`/`maxFileSizeBytes`/`accept` validation and automatic `URL.revokeObjectURL` cleanup on remove, submit, or unmount.
+- **WAI-ARIA `/slash` Command Menu** — live filtering + `↑`/`↓`/`Enter`/`Tab`/`Esc` keyboard navigation with zero popover libraries.
+- **SSR-Safe `persistKey` Draft Autosave + 6 AI Themes** — saves drafts to `localStorage` inside `useEffect` only (zero Next.js hydration mismatch) and wipes cleanly on submit.
 
-| Feature                                             | `@tailwolf-ui/ai-prompt-box` | Heavy AI Chat Kits |   DIY `<textarea>`   |
-| :-------------------------------------------------- | :--------------------------: | :----------------: | :------------------: |
-| **Bundle Size (min+gzip)**                          |        **`5.91 KB`**         |     40–150+ KB     | ~1–2 KB (grows fast) |
-| **Runtime Dependencies**                            |           **`0`**            |       5–15+        |          0           |
-| **Auto-Grow + iOS 16px Anti-Zoom**                  |           Built-in           |       Varies       |        Manual        |
-| **IME Composition (`isComposing`) Guard**           |           Built-in           |    Often missed    |     Often missed     |
-| **Send ↔ Stop Streaming State Machine**             |           Built-in           |      Built-in      |        Manual        |
-| **Screenshot Paste, Drag-Drop & `revokeObjectURL`** |           Built-in           |  Partial / Heavy   |    Manual & leaky    |
-| **Keyboard `/slash` Command Menu (WAI-ARIA)**       |           Built-in           |     Extra dep      |        Manual        |
-| **6 Matching AI Themes (Dark + Light)**             |           Built-in           |      1 theme       |        Manual        |
-| **SSR-Safe `persistKey` Draft Autosave**            |           Built-in           |        Rare        |        Manual        |
+---
+
+## Real-World Use Cases
+
+- **AI Chat & Copilot Interfaces:** Drop-in composer for Vercel AI SDK (`useChat`), OpenAI, Anthropic, or Gemini apps.
+- **Multimodal Vision & Document Chat:** Paste screenshots directly (`Ctrl/Cmd+V`) or drag-and-drop PDFs/images with instant thumbnail chips and size/type validation.
+- **Power-User & Coding Agent Workflows:** Expose `/summarize`, `/code`, `/table`, or `/search` slash commands with keyboard navigation and custom `leadingActions` (model picker, web-search toggle).
+- **International & Mobile-First AI Apps:** Reliable typing on iPhones and IME keyboards out of the box.
+
+---
+
+## How It Compares to Popular Alternatives
+
+| Feature                               | `@tailwolf-ui/ai-prompt-box` | AI Elements (shadcn/ui)  |  `assistant-ui` Composer  |       `prompt-kit`       |   DIY `<textarea>`   |
+| :------------------------------------ | :--------------------------: | :----------------------: | :-----------------------: | :----------------------: | :------------------: |
+| **Bundle Size (min+gzip)**            |        **`5.91 KB`**         | Depends on shadcn + deps | Full runtime (~30–60+ KB) | Depends on shadcn + deps | ~1–2 KB (grows fast) |
+| **Runtime Dependencies**              |           **`0`**            | Radix / Base UI + icons  |   Multiple runtime pkgs   |  shadcn / Radix + icons  |          0           |
+| **Auto-Grow + iOS 16px Anti-Zoom**    |         **Built-in**         |          Varies          |         Built-in          |         Built-in         |        Manual        |
+| **IME (`isComposing`) Guard**         |         **Built-in**         |       Often missed       |         Built-in          |          Varies          |     Often missed     |
+| **Paste/Drop + `revokeObjectURL`**    |         **Built-in**         |     Partial / manual     |         Built-in          |         Partial          |    Manual & leaky    |
+| **Keyboard `/slash` Menu (WAI-ARIA)** |    **Built-in (0 deps)**     |    Extra dep / custom    |          Custom           |          Custom          |        Manual        |
+| **SSR-Safe `persistKey` Drafts**      |         **Built-in**         |            No            |            No             |            No            |        Manual        |
+| **6 Matching AI Themes**              |    **Yes (Dark + Light)**    |     1 default style      |      1 default theme      |     1 default style      |        Manual        |
 
 ---
 
@@ -44,7 +63,7 @@ pnpm add ai-prompt-box
 
 ### Tailwind CSS Setup
 
-**Tailwind CSS v4** — add `@source` once in your global CSS so Tailwind scans the package classes:
+**Tailwind CSS v4** — add `@source` once in your global CSS:
 
 ```css
 @import "tailwindcss";
@@ -64,7 +83,7 @@ content: [
 
 ## Complete 3-Piece AI Chat Trio (`17.45 KB` Total, `0` Deps)
 
-Snap `@tailwolf-ui/ai-thought-box` (`3.80 KB`) + `@tailwolf-ui/smooth-stream-md` (`7.74 KB`) + `@tailwolf-ui/ai-prompt-box` (`5.91 KB`) together with one shared theme prop:
+Snap `@tailwolf-ui/ai-thought-box` (`3.80 KB`) + `@tailwolf-ui/smooth-stream-md` (`7.74 KB`) + `@tailwolf-ui/ai-prompt-box` (`5.91 KB`) together with one shared `theme` prop:
 
 ```tsx
 "use client";
@@ -122,44 +141,8 @@ export function AiChatTrio() {
 
 ---
 
-## Tree-Shakeable Single Theme Import
-
-Import a single theme preset via `themePreset` so your bundler drops unused themes:
-
-```tsx
-import { AiPromptBox, geminiPromptTheme } from "@tailwolf-ui/ai-prompt-box";
-
-<AiPromptBox onSubmit="{handleSend}" themePreset="{geminiPromptTheme}" />;
-```
-
----
-
-## Props API (`<AiPromptBox />`)
-
-| Prop                                             | Type                                                                           | Default             | Description                                                             |
-| :----------------------------------------------- | :----------------------------------------------------------------------------- | :------------------ | :---------------------------------------------------------------------- |
-| `value` / `defaultValue`                         | `string`                                                                       | `""`                | Controlled or uncontrolled textarea value.                              |
-| `onValueChange`                                  | `(value: string) => void`                                                      | —                   | Fires whenever input text changes.                                      |
-| `onSubmit`                                       | `(payload: { text, attachments }) => void`                                     | —                   | Fires on Enter or Send click when text or attachments are present.      |
-| `onStop`                                         | `() => void`                                                                   | —                   | Fires when clicking the Stop button during `status="streaming"`.        |
-| `status`                                         | `"idle" \| "streaming" \| "submitting" \| "disabled" \| "error"`               | `"idle"`            | Controls Send ↔ Stop morphing, disabled state, and error ring.          |
-| `theme`                                          | `"minimal" \| "deepseek" \| "chatgpt" \| "claude" \| "gemini" \| "perplexity"` | `"minimal"`         | Built-in AI-inspired theme matching Members #1 & #2.                    |
-| `themePreset`                                    | `AiPromptThemeConfig`                                                          | —                   | Single imported or custom theme object (best tree-shaking).             |
-| `submitOnEnter`                                  | `boolean`                                                                      | `true`              | `Enter` submits, `Shift+Enter` inserts newline (IME-safe).              |
-| `maxRows` / `maxHeightPx`                        | `number`                                                                       | `8` / `200`         | Auto-grow ceiling before switching to smooth vertical scroll.           |
-| `maxLength` / `showCounter`                      | `number` / `boolean`                                                           | `—` / `false`       | Optional max length and subtle live char/approx-token counter.          |
-| `enableAttachments`                              | `boolean`                                                                      | `true`              | Enables clipboard paste, drag-and-drop, and file picker chips.          |
-| `accept` / `maxFiles` / `maxFileSizeBytes`       | `string` / `number`                                                            | `—` / `5` / `10 MB` | File validation rules with automatic `URL.revokeObjectURL` cleanup.     |
-| `onAttachmentError`                              | `(error: AiPromptAttachmentError) => void`                                     | —                   | Callback for `max-files`, `max-size`, or `invalid-type` errors.         |
-| `commands` / `onCommandSelect`                   | `readonly AiPromptCommand[]`                                                   | —                   | Keyboard-navigable `/slash` command menu (`↑`/`↓`/`Enter`/`Tab`/`Esc`). |
-| `persistKey`                                     | `string`                                                                       | —                   | SSR-safe `localStorage` draft autosave (cleared on submit).             |
-| `leadingActions` / `footerHint`                  | `ReactNode`                                                                    | —                   | Custom toolbar controls (model picker, toggles) and footer hint.        |
-| `errorMessage`                                   | `string`                                                                       | —                   | Inline accessible `role="alert"` error message below the composer.      |
-| `className` / `classNames`                       | `string` / `AiPromptClassNames`                                                | —                   | Root and granular slot-level Tailwind overrides.                        |
-| `placeholder` / `ariaLabel` / `id` / `autoFocus` | `string` / `boolean`                                                           | `"Ask anything..."` | Standard accessibility and focus controls (`forwardRef` supported).     |
-
----
-
 ## Disclaimer & License
 
-*TailWolf UI is an independent open-source project and is not affiliated with Tailwind
+_TailWolf UI is an independent open-source project and is not affiliated with Tailwind Labs Inc., OpenAI, Anthropic, Google, DeepSeek, or Perplexity._
+
+MIT © [Manoj](https://github.com/manojspro)

@@ -257,6 +257,27 @@ importers:
         specifier: ^18.0.0 || ^19.0.0
         version: 19.3.1(react@19.3.1)
 
+  packages/morph-button:
+    dependencies:
+      react:
+        specifier: ^18.0.0 || ^19.0.0
+        version: 19.3.1
+      react-dom:
+        specifier: ^18.0.0 || ^19.0.0
+        version: 19.3.1(react@19.3.1)
+
+  packages/morph-button-alias:
+    dependencies:
+      '@tailwolf-ui/morph-button':
+        specifier: workspace:^
+        version: link:../morph-button
+      react:
+        specifier: ^18.0.0 || ^19.0.0
+        version: 19.3.1
+      react-dom:
+        specifier: ^18.0.0 || ^19.0.0
+        version: 19.3.1(react@19.3.1)
+
   packages/smooth-stream-md:
     dependencies:
       react:
