@@ -20,7 +20,7 @@ pnpm add ai-thought-box
 import { AiThoughtBox } from "ai-thought-box";
 
 <AiThoughtBox status="thinking" theme="claude">
-  Analyzing your prompt and checking edge cases...
+	Analyzing your prompt and checking edge cases...
 </AiThoughtBox>;
 ```
 
@@ -30,4 +30,4 @@ import { AiThoughtBox } from "ai-thought-box";
 - **Main Scoped Package & Full Docs:** https://www.npmjs.com/package/@tailwolf-ui/ai-thought-box
 - **Copy-Paste Registry JSON:** https://tailwolf.pages.dev/r/ai-thought-box.json
 
-*TailWolf UI is an independent open-source project and is not affiliated with Tailwind Labs Inc., OpenAI, Anthropic, Google, DeepSeek, or Perplexity.*
+_TailWolf UI is an independent open-source project and is not affiliated with Tailwind Labs Inc., OpenAI, Anthropic, Google, DeepSeek, or Perplexity._

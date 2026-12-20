@@ -257,6 +257,27 @@ importers:
         specifier: ^18.0.0 || ^19.0.0
         version: 19.3.1(react@19.3.1)
 
+  packages/hero-backdrop:
+    dependencies:
+      react:
+        specifier: ^18.0.0 || ^19.0.0
+        version: 19.3.1
+      react-dom:
+        specifier: ^18.0.0 || ^19.0.0
+        version: 19.3.1(react@19.3.1)
+
+  packages/hero-backdrop-alias:
+    dependencies:
+      '@tailwolf-ui/hero-backdrop':
+        specifier: workspace:^
+        version: link:../hero-backdrop
+      react:
+        specifier: ^18.0.0 || ^19.0.0
+        version: 19.3.1
+      react-dom:
+        specifier: ^18.0.0 || ^19.0.0
+        version: 19.3.1(react@19.3.1)
+
   packages/morph-button:
     dependencies:
       react:

@@ -18,7 +18,7 @@ Part of **[TailWolf UI](https://tailwolf.pages.dev)** — Lightweight, Zero-Bloa
 
 ## Why Install `@tailwolf-ui/smooth-stream-md`?
 
-Standard Markdown libraries (`react-markdown` + `remark-gfm` + `rehype-highlight`) easily add **100–250+ KB** to your bundle and weren't built for token-by-token LLM streams—so half-typed `**bold`, `[links](https://...`, and unclosed ```` ```ts ```` fences flash broken syntax and re-render the entire message on every incoming token.
+Standard Markdown libraries (`react-markdown` + `remark-gfm` + `rehype-highlight`) easily add **100–250+ KB** to your bundle and weren't built for token-by-token LLM streams—so half-typed `**bold`, `[links](https://...`, and unclosed ` ```ts ` fences flash broken syntax and re-render the entire message on every incoming token.
 
 - **`7.74 KB` min+gzip, `0` runtime dependencies** — replaces heavy Markdown + plugin chains.
 - **Stream-Tail Auto-Repair (`repairStreamingMarkdown`)** — cleanly closes partial bold/italic/strikethrough, incomplete links, GFM tables, and open code fences while `isStreaming={true}`.
@@ -40,15 +40,15 @@ Standard Markdown libraries (`react-markdown` + `remark-gfm` + `rehype-highlight
 
 ## How It Compares to Popular Alternatives
 
-| Feature | `@tailwolf-ui/smooth-stream-md` | `react-markdown` + `remark-gfm` | `marked` / `markdown-it` + HTML | `assistant-ui` Markdown |
-| :--- | :---: | :---: | :---: | :---: |
-| **Bundle Size (min+gzip)** | **`7.74 KB`** | ~45–150+ KB (with plugins) | ~15–40 KB (+ DOMPurify) | Full runtime + markdown deps |
-| **Runtime Dependencies** | **`0`** | 20+ (`unified`, `remark`, `mdast`) | 1–3 (+ sanitizer) | Multiple |
-| **Partial Stream-Tail Repair** | **Built-in** | No (flickers on half-tags) | No (flickers on half-tags) | Partial / plugin |
-| **Frozen-Block `React.memo`** | **Built-in (60fps)** | Re-parses full doc by default | Re-parses full string | Supported |
-| **Zero `dangerouslySetInnerHTML`** | **Yes (Pure React)** | Yes | No (needs DOMPurify) | Yes |
-| **Built-In `useSmartAutoScroll`** | **Included** | No (extra package) | No | Included in runtime |
-| **6 Matching AI Themes + Copy Btn** | **Built-in** | Manual CSS + custom renderer | Manual | 1 default theme |
+| Feature                             | `@tailwolf-ui/smooth-stream-md` |  `react-markdown` + `remark-gfm`   | `marked` / `markdown-it` + HTML |   `assistant-ui` Markdown    |
+| :---------------------------------- | :-----------------------------: | :--------------------------------: | :-----------------------------: | :--------------------------: |
+| **Bundle Size (min+gzip)**          |          **`7.74 KB`**          |     ~45–150+ KB (with plugins)     |     ~15–40 KB (+ DOMPurify)     | Full runtime + markdown deps |
+| **Runtime Dependencies**            |             **`0`**             | 20+ (`unified`, `remark`, `mdast`) |        1–3 (+ sanitizer)        |           Multiple           |
+| **Partial Stream-Tail Repair**      |          **Built-in**           |     No (flickers on half-tags)     |   No (flickers on half-tags)    |       Partial / plugin       |
+| **Frozen-Block `React.memo`**       |      **Built-in (60fps)**       |   Re-parses full doc by default    |      Re-parses full string      |          Supported           |
+| **Zero `dangerouslySetInnerHTML`**  |      **Yes (Pure React)**       |                Yes                 |      No (needs DOMPurify)       |             Yes              |
+| **Built-In `useSmartAutoScroll`**   |          **Included**           |         No (extra package)         |               No                |     Included in runtime      |
+| **6 Matching AI Themes + Copy Btn** |          **Built-in**           |    Manual CSS + custom renderer    |             Manual              |       1 default theme        |
 
 ---
 
@@ -73,9 +73,9 @@ pnpm add smooth-stream-md
 
 ```js
 content: [
-  "./src/**/*.{ts,tsx}",
-  "./node_modules/@tailwolf-ui/smooth-stream-md/dist/**/*.{js,cjs}",
-]
+	"./src/**/*.{ts,tsx}",
+	"./node_modules/@tailwolf-ui/smooth-stream-md/dist/**/*.{js,cjs}",
+];
 ```
 
 ---
@@ -85,25 +85,32 @@ content: [
 ```tsx
 "use client";
 
-import { SmoothStreamMD, useSmartAutoScroll } from "@tailwolf-ui/smooth-stream-md";
+import {
+	SmoothStreamMD,
+	useSmartAutoScroll,
+} from "@tailwolf-ui/smooth-stream-md";
 
 export function StreamingReply({
-  content,
-  isStreaming,
+	content,
+	isStreaming,
 }: {
-  content: string;
-  isStreaming: boolean;
+	content: string;
+	isStreaming: boolean;
 }) {
-  const { containerRef } = useSmartAutoScroll({
-    trigger: content,
-    enabled: isStreaming,
-  });
+	const { containerRef } = useSmartAutoScroll({
+		trigger: content,
+		enabled: isStreaming,
+	});
 
-  return (
-    <div ref={containerRef} className="max-h-[480px] overflow-y-auto">
-      <SmoothStreamMD content="{content}" isStreaming="{isStreaming}" theme="claude"/>
-    </div>
-  );
+	return (
+		<div ref={containerRef} className="max-h-[480px] overflow-y-auto">
+			<SmoothStreamMD
+				content="{content}"
+				isStreaming="{isStreaming}"
+				theme="claude"
+			/>
+		</div>
+	);
 }
 ```
 
@@ -111,16 +118,16 @@ export function StreamingReply({
 
 ## Complete the 3-Piece TailWolf AI Chat Trio (`17.45 KB` Total, `0` Deps)
 
-| Package | Role | Size (min+gzip) | Deps |
-| :--- | :--- | :---: | :---: |
-| [`@tailwolf-ui/ai-thought-box`](https://www.npmjs.com/package/@tailwolf-ui/ai-thought-box) | Collapsible reasoning & live stopwatch | `3.80 KB` | `0` |
-| **`@tailwolf-ui/smooth-stream-md`** | Flicker-free, XSS-safe streaming Markdown | `7.74 KB` | `0` |
-| [`@tailwolf-ui/ai-prompt-box`](https://www.npmjs.com/package/@tailwolf-ui/ai-prompt-box) | Auto-grow prompt bar, paste chips, `/slash` & Stop | `5.91 KB` | `0` |
+| Package                                                                                    | Role                                               | Size (min+gzip) | Deps |
+| :----------------------------------------------------------------------------------------- | :------------------------------------------------- | :-------------: | :--: |
+| [`@tailwolf-ui/ai-thought-box`](https://www.npmjs.com/package/@tailwolf-ui/ai-thought-box) | Collapsible reasoning & live stopwatch             |    `3.80 KB`    | `0`  |
+| **`@tailwolf-ui/smooth-stream-md`**                                                        | Flicker-free, XSS-safe streaming Markdown          |    `7.74 KB`    | `0`  |
+| [`@tailwolf-ui/ai-prompt-box`](https://www.npmjs.com/package/@tailwolf-ui/ai-prompt-box)   | Auto-grow prompt bar, paste chips, `/slash` & Stop |    `5.91 KB`    | `0`  |
 
 ---
 
 ## Disclaimer & License
 
-*TailWolf UI is an independent open-source project and is not affiliated with Tailwind Labs Inc., OpenAI, Anthropic, Google, DeepSeek, or Perplexity.*
+_TailWolf UI is an independent open-source project and is not affiliated with Tailwind Labs Inc., OpenAI, Anthropic, Google, DeepSeek, or Perplexity._
 
 MIT © [Manoj](https://github.com/manojspro)

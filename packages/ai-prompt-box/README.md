@@ -40,16 +40,16 @@ Building a production AI chat input looks simple until you hit iOS Safari auto-z
 
 ## How It Compares to Popular Alternatives
 
-| Feature | `@tailwolf-ui/ai-prompt-box` | AI Elements (shadcn/ui) | `assistant-ui` Composer | `prompt-kit` | DIY `<textarea>` |
-| :--- | :---: | :---: | :---: | :---: | :---: |
-| **Bundle Size (min+gzip)** | **`5.91 KB`** | Depends on shadcn + deps | Full runtime (~30–60+ KB) | Depends on shadcn + deps | ~1–2 KB (grows fast) |
-| **Runtime Dependencies** | **`0`** | Radix / Base UI + icons | Multiple runtime pkgs | shadcn / Radix + icons | 0 |
-| **Auto-Grow + iOS 16px Anti-Zoom** | **Built-in** | Varies | Built-in | Built-in | Manual |
-| **IME (`isComposing`) Guard** | **Built-in** | Often missed | Built-in | Varies | Often missed |
-| **Paste/Drop + `revokeObjectURL`** | **Built-in** | Partial / manual | Built-in | Partial | Manual & leaky |
-| **Keyboard `/slash` Menu (WAI-ARIA)** | **Built-in (0 deps)** | Extra dep / custom | Custom | Custom | Manual |
-| **SSR-Safe `persistKey` Drafts** | **Built-in** | No | No | No | Manual |
-| **6 Matching AI Themes** | **Yes (Dark + Light)** | 1 default style | 1 default theme | 1 default style | Manual |
+| Feature                               | `@tailwolf-ui/ai-prompt-box` | AI Elements (shadcn/ui)  |  `assistant-ui` Composer  |       `prompt-kit`       |   DIY `<textarea>`   |
+| :------------------------------------ | :--------------------------: | :----------------------: | :-----------------------: | :----------------------: | :------------------: |
+| **Bundle Size (min+gzip)**            |        **`5.91 KB`**         | Depends on shadcn + deps | Full runtime (~30–60+ KB) | Depends on shadcn + deps | ~1–2 KB (grows fast) |
+| **Runtime Dependencies**              |           **`0`**            | Radix / Base UI + icons  |   Multiple runtime pkgs   |  shadcn / Radix + icons  |          0           |
+| **Auto-Grow + iOS 16px Anti-Zoom**    |         **Built-in**         |          Varies          |         Built-in          |         Built-in         |        Manual        |
+| **IME (`isComposing`) Guard**         |         **Built-in**         |       Often missed       |         Built-in          |          Varies          |     Often missed     |
+| **Paste/Drop + `revokeObjectURL`**    |         **Built-in**         |     Partial / manual     |         Built-in          |         Partial          |    Manual & leaky    |
+| **Keyboard `/slash` Menu (WAI-ARIA)** |    **Built-in (0 deps)**     |    Extra dep / custom    |          Custom           |          Custom          |        Manual        |
+| **SSR-Safe `persistKey` Drafts**      |         **Built-in**         |            No            |            No             |            No            |        Manual        |
+| **6 Matching AI Themes**              |    **Yes (Dark + Light)**    |     1 default style      |      1 default theme      |     1 default style      |        Manual        |
 
 ---
 
@@ -74,9 +74,9 @@ pnpm add ai-prompt-box
 
 ```js
 content: [
-  "./src/**/*.{ts,tsx}",
-  "./node_modules/@tailwolf-ui/ai-prompt-box/dist/**/*.{js,cjs}",
-]
+	"./src/**/*.{ts,tsx}",
+	"./node_modules/@tailwolf-ui/ai-prompt-box/dist/**/*.{js,cjs}",
+];
 ```
 
 ---
@@ -143,6 +143,6 @@ export function AiChatTrio() {
 
 ## Disclaimer & License
 
-*TailWolf UI is an independent open-source project and is not affiliated with Tailwind Labs Inc., OpenAI, Anthropic, Google, DeepSeek, or Perplexity.*
+_TailWolf UI is an independent open-source project and is not affiliated with Tailwind Labs Inc., OpenAI, Anthropic, Google, DeepSeek, or Perplexity._
 
 MIT © [Manoj](https://github.com/manojspro)

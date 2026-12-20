@@ -31,7 +31,7 @@ Reasoning models (DeepSeek R1, Claude, OpenAI o-series, Gemini Thinking) stream 
 ## Real-World Use Cases
 
 - **Reasoning & Chain-of-Thought Displays:** Stream DeepSeek `<think>`, Claude Extended Thinking, or OpenAI reasoning traces cleanly above the final reply.
-- **AI Agent & Tool-Call Timelines:** Show multi-step agent progress (*"Searching docs..."*, *"Running SQL query..."*) that auto-collapses once the answer arrives.
+- **AI Agent & Tool-Call Timelines:** Show multi-step agent progress (_"Searching docs..."_, _"Running SQL query..."_) that auto-collapses once the answer arrives.
 - **RAG & Research Assistants:** Present Perplexity-style step checklists without cluttering the main chat bubble.
 - **Local LLM / Ollama Frontends:** Give lightweight local chat UIs a polished Claude/DeepSeek feel in under 4 KB.
 
@@ -39,15 +39,15 @@ Reasoning models (DeepSeek R1, Claude, OpenAI o-series, Gemini Thinking) stream 
 
 ## How It Compares to Popular Alternatives
 
-| Feature | `@tailwolf-ui/ai-thought-box` | AI Elements (shadcn/ui) | `assistant-ui` | `prompt-kit` | DIY Accordion |
-| :--- | :---: | :---: | :---: | :---: | :---: |
-| **Bundle Size (min+gzip)** | **`3.80 KB`** | Depends on shadcn + Radix/Base UI | Full chat runtime (~30–60+ KB) | Depends on shadcn + deps | ~1–2 KB (grows fast) |
-| **Runtime Dependencies** | **`0`** | Radix / Base UI + icons | Multiple runtime pkgs | shadcn / Radix + icons | 0 |
-| **Framework / Runtime Lock-In** | **None (Standalone)** | shadcn/ui setup | assistant-ui runtime | shadcn/ui setup | None |
-| **6 Built-In AI Themes** | **Yes (Dark + Light)** | 1 default style | 1 default theme | 1 default style | Manual |
-| **Hydration-Safe Stopwatch** | **Built-in** | Manual / custom | Partial | Partial | Manual |
-| **Zero-JS CSS Grid Collapse** | **Built-in + Reduced Motion** | Animation dep / CSS | Runtime / CSS | Animation dep / CSS | Manual |
-| **npm + Registry JSON + `llms.txt`** | **All 3** | CLI copy-paste | npm + CLI | CLI copy-paste | — |
+| Feature                              | `@tailwolf-ui/ai-thought-box` |      AI Elements (shadcn/ui)      |         `assistant-ui`         |       `prompt-kit`       |    DIY Accordion     |
+| :----------------------------------- | :---------------------------: | :-------------------------------: | :----------------------------: | :----------------------: | :------------------: |
+| **Bundle Size (min+gzip)**           |         **`3.80 KB`**         | Depends on shadcn + Radix/Base UI | Full chat runtime (~30–60+ KB) | Depends on shadcn + deps | ~1–2 KB (grows fast) |
+| **Runtime Dependencies**             |            **`0`**            |      Radix / Base UI + icons      |     Multiple runtime pkgs      |  shadcn / Radix + icons  |          0           |
+| **Framework / Runtime Lock-In**      |     **None (Standalone)**     |          shadcn/ui setup          |      assistant-ui runtime      |     shadcn/ui setup      |         None         |
+| **6 Built-In AI Themes**             |    **Yes (Dark + Light)**     |          1 default style          |        1 default theme         |     1 default style      |        Manual        |
+| **Hydration-Safe Stopwatch**         |         **Built-in**          |          Manual / custom          |            Partial             |         Partial          |        Manual        |
+| **Zero-JS CSS Grid Collapse**        | **Built-in + Reduced Motion** |        Animation dep / CSS        |         Runtime / CSS          |   Animation dep / CSS    |        Manual        |
+| **npm + Registry JSON + `llms.txt`** |           **All 3**           |          CLI copy-paste           |           npm + CLI            |      CLI copy-paste      |          —           |
 
 ---
 
@@ -72,9 +72,9 @@ pnpm add ai-thought-box
 
 ```js
 content: [
-  "./src/**/*.{ts,tsx}",
-  "./node_modules/@tailwolf-ui/ai-thought-box/dist/**/*.{js,cjs}",
-]
+	"./src/**/*.{ts,tsx}",
+	"./node_modules/@tailwolf-ui/ai-thought-box/dist/**/*.{js,cjs}",
+];
 ```
 
 ---
@@ -101,16 +101,16 @@ export function ReasoningStep({ isThinking, thoughts }: { isThinking: boolean; t
 
 All 3 components share the exact same **6 AI themes** (`minimal`, `deepseek`, `chatgpt`, `claude`, `gemini`, `perplexity`):
 
-| Package | Role | Size (min+gzip) | Deps |
-| :--- | :--- | :---: | :---: |
-| **`@tailwolf-ui/ai-thought-box`** | Collapsible reasoning & live stopwatch | `3.80 KB` | `0` |
-| [`@tailwolf-ui/smooth-stream-md`](https://www.npmjs.com/package/@tailwolf-ui/smooth-stream-md) | Flicker-free, XSS-safe streaming Markdown | `7.74 KB` | `0` |
-| [`@tailwolf-ui/ai-prompt-box`](https://www.npmjs.com/package/@tailwolf-ui/ai-prompt-box) | Auto-grow prompt bar, paste chips, `/slash` & Stop | `5.91 KB` | `0` |
+| Package                                                                                        | Role                                               | Size (min+gzip) | Deps |
+| :--------------------------------------------------------------------------------------------- | :------------------------------------------------- | :-------------: | :--: |
+| **`@tailwolf-ui/ai-thought-box`**                                                              | Collapsible reasoning & live stopwatch             |    `3.80 KB`    | `0`  |
+| [`@tailwolf-ui/smooth-stream-md`](https://www.npmjs.com/package/@tailwolf-ui/smooth-stream-md) | Flicker-free, XSS-safe streaming Markdown          |    `7.74 KB`    | `0`  |
+| [`@tailwolf-ui/ai-prompt-box`](https://www.npmjs.com/package/@tailwolf-ui/ai-prompt-box)       | Auto-grow prompt bar, paste chips, `/slash` & Stop |    `5.91 KB`    | `0`  |
 
 ---
 
 ## Disclaimer & License
 
-*TailWolf UI is an independent open-source project and is not affiliated with Tailwind Labs Inc., OpenAI, Anthropic, Google, DeepSeek, or Perplexity.*
+_TailWolf UI is an independent open-source project and is not affiliated with Tailwind Labs Inc., OpenAI, Anthropic, Google, DeepSeek, or Perplexity._
 
 MIT © [Manoj](https://github.com/manojspro)

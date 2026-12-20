@@ -19,7 +19,7 @@ pnpm add smooth-stream-md
 ```tsx
 import { SmoothStreamMD } from "smooth-stream-md";
 
-<SmoothStreamMD content="{streamedText}" isStreaming="{true}" theme="claude"/>;
+<SmoothStreamMD content="{streamedText}" isStreaming="{true}" theme="claude" />;
 ```
 
 ## Links
@@ -28,4 +28,4 @@ import { SmoothStreamMD } from "smooth-stream-md";
 - **Main Scoped Package & Full Docs:** [https://www.npmjs.com/package/@tailwolf-ui/smooth-stream-md](https://www.npmjs.com/package/@tailwolf-ui/smooth-stream-md)
 - **Copy-Paste Registry JSON:** [https://tailwolf.pages.dev/r/smooth-stream-md.json](https://tailwolf.pages.dev/r/smooth-stream-md.json)
 
-*TailWolf UI is an independent open-source project and is not affiliated with Tailwind Labs Inc., OpenAI, Anthropic, Google, DeepSeek, or Perplexity.*
+_TailWolf UI is an independent open-source project and is not affiliated with Tailwind Labs Inc., OpenAI, Anthropic, Google, DeepSeek, or Perplexity._

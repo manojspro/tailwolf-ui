@@ -1,0 +1,73 @@
+{
+	"name": "@tailwolf-ui/hero-backdrop",
+	"version": "0.1.0",
+	"description": "Lightweight(<5 KB) pure-CSS React + Tailwind hero background: Flowing Beams, Aurora, Lamp Glow, Shooting Stars, Mesh & Grain. No deps.",
+	"license": "MIT",
+	"author": "Manoj <http://github.com/manojspro>",
+	"homepage": "https://tailwolf.mprifact.com/components/hero-backdrop",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/manojspro/tailwolf-ui.git",
+		"directory": "packages/hero-backdrop"
+	},
+	"bugs": {
+		"url": "https://github.com/manojspro/tailwolf-ui/issues"
+	},
+	"keywords": [
+		"tailwolf",
+		"tailwind",
+		"react",
+		"nextjs",
+		"hero",
+		"backdrop",
+		"background",
+		"aurora",
+		"beams",
+		"lamp",
+		"shooting-stars",
+		"mesh-gradient",
+		"noise-grain",
+		"animations",
+		"shadcn"
+	],
+	"publishConfig": {
+		"access": "public"
+	},
+	"type": "module",
+	"sideEffects": false,
+	"files": [
+		"dist",
+		"README.md",
+		"LICENSE"
+	],
+	"main": "./dist/index.cjs",
+	"module": "./dist/index.js",
+	"types": "./dist/index.d.ts",
+	"exports": {
+		".": {
+			"import": {
+				"types": "./dist/index.d.ts",
+				"default": "./dist/index.js"
+			},
+			"require": {
+				"types": "./dist/index.d.cts",
+				"default": "./dist/index.cjs"
+			}
+		}
+	},
+	"peerDependencies": {
+		"react": "^18.0.0 || ^19.0.0",
+		"react-dom": "^18.0.0 || ^19.0.0"
+	},
+	"engines": {
+		"node": ">=20.0.0"
+	},
+	"scripts": {
+		"build": "tsup",
+		"dev": "tsup --watch",
+		"typecheck": "tsc --noEmit",
+		"test": "vitest run",
+		"test:converage": "vitest run --coverage",
+		"check:pkg": "publint && pnpm pack && attw tailwolf-ui-hero-backdrop-*.tgz && rm -f tailwolf-ui-hero-backdrop-*.tgz"
+	}
+}
