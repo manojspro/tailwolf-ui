@@ -1,6 +1,6 @@
 {
 	"name": "@tailwolf-ui/hero-backdrop",
-	"version": "0.1.0",
+	"version": "1.0.0",
 	"description": "Lightweight(<5 KB) pure-CSS React + Tailwind hero background: Flowing Beams, Aurora, Lamp Glow, Shooting Stars, Mesh & Grain. No deps.",
 	"license": "MIT",
 	"author": "Manoj <http://github.com/manojspro>",

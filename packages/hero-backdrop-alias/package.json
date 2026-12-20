@@ -1,6 +1,6 @@
 {
 	"name": "hero-backdrop",
-	"version": "0.1.0",
+	"version": "1.0.0",
 	"description": "Convenient alias for @tailwolf-ui/hero-backdrop — Lightweight (<5 KB) pure-CSS React + Tailwind hero backgrounds. 0 deps.",
 	"license": "MIT",
 	"author": "Manoj <https://github.com/manojspro>",
