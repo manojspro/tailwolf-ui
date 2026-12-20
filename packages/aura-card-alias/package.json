@@ -1,6 +1,6 @@
 {
 	"name": "aura-card",
-	"version": "0.1.0",
+	"version": "1.0.0",
 	"description": "Convenient alias for @tailwolf-ui/aura-card — Lightweight (<5 KB) pure-CSS React + Tailwind Spotlight, 3D Tilt, Border Beam, Foil & Flip cards. 0 deps.",
 	"license": "MIT",
 	"author": "Manoj <https://github.com/manojspro>",

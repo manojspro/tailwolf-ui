@@ -1,6 +1,6 @@
 {
 	"name": "@tailwolf-ui/aura-card",
-	"version": "0.1.0",
+	"version": "1.0.0",
 	"description": "Add marvelous aura to React + Tailwind cards (<5 KB, 0 deps): pure-CSS Spotlight, 3D Tilt, Border Beam, Holo Foil, Glass & 3D Flip.",
 	"license": "MIT",
 	"author": "Manoj <https://github.com/manojspro>",
