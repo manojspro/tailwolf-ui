@@ -257,6 +257,27 @@ importers:
         specifier: ^18.0.0 || ^19.0.0
         version: 19.3.1(react@19.3.1)
 
+  packages/aura-card:
+    dependencies:
+      react:
+        specifier: ^18.0.0 || ^19.0.0
+        version: 19.3.1
+      react-dom:
+        specifier: ^18.0.0 || ^19.0.0
+        version: 19.3.1(react@19.3.1)
+
+  packages/aura-card-alias:
+    dependencies:
+      '@tailwolf-ui/aura-card':
+        specifier: workspace:^
+        version: link:../aura-card
+      react:
+        specifier: ^18.0.0 || ^19.0.0
+        version: 19.3.1
+      react-dom:
+        specifier: ^18.0.0 || ^19.0.0
+        version: 19.3.1(react@19.3.1)
+
   packages/hero-backdrop:
     dependencies:
       react:
