@@ -1,67 +1,68 @@
 {
-  "name": "flex-table",
-  "version": "0.1.0",
-  "description": "Convenient alias for @tailwolf-ui/flex-table — Lightweight (<8.5 KB) React + Tailwind table auto-morphing into mobile cards. 0 deps.",
-  "license": "MIT",
-  "author": "Manoj <https://github.com/manojspro>",
-  "homepage": "https://tailwolf.pages.dev/components/flex-table",
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/manojspro/tailwolf-ui.git",
-    "directory": "packages/flex-table-alias"
-  },
-  "bugs": {
-    "url": "https://github.com/manojspro/tailwolf-ui/issues"
-  },
-  "keywords": [
-    "tailwolf",
-    "tailwind",
-    "react",
-    "nextjs",
-    "data-table",
-    "flex-table",
-    "responsive-table",
-    "mobile-cards",
-    "csv-export"
-  ],
-  "publishConfig": {
-    "access": "public"
-  },
-  "type": "module",
-  "sideEffects": false,
-  "files": [
-    "dist",
-    "README.md",
-    "LICENSE"
-  ],
-  "main": "./dist/index.cjs",
-  "module": "./dist/index.js",
-  "types": "./dist/index.d.ts",
-  "exports": {
-    ".": {
-      "import": {
-        "types": "./dist/index.d.ts",
-        "default": "./dist/index.js"
-      },
-      "require": {
-        "types": "./dist/index.d.cts",
-        "default": "./dist/index.cjs"
-      }
-    }
-  },
-  "dependencies": {
-    "@tailwolf-ui/flex-table": "workspace:^"
-  },
-  "peerDependencies": {
-    "react": "^18.0.0 || ^19.0.0",
-    "react-dom": "^18.0.0 || ^19.0.0"
-  },
-  "engines": {
-    "node": ">=20.0.0"
-  },
-  "scripts": {
-    "build": "tsup",
-    "typecheck": "tsc --noEmit",
-    "check:pkg": "publint && pnpm pack && attw flex-table-*.tgz && rm -f flex-table-*.tgz"
-  }
+	"name": "table-to-cards",
+	"version": "0.1.0",
+	"description": "Convenient alias for @tailwolf-ui/flex-table — Lightweight (<8.5 KB) React + Tailwind table auto-morphing into mobile cards. 0 deps.",
+	"license": "MIT",
+	"author": "Manoj <https://github.com/manojspro>",
+	"homepage": "https://tailwolf.pages.dev/components/flex-table",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/manojspro/tailwolf-ui.git",
+		"directory": "packages/flex-table-alias"
+	},
+	"bugs": {
+		"url": "https://github.com/manojspro/tailwolf-ui/issues"
+	},
+	"keywords": [
+		"tailwolf",
+		"tailwind",
+		"react",
+		"nextjs",
+		"data-table",
+		"table-to-cards",
+		"flex-table",
+		"responsive-table",
+		"mobile-cards",
+		"csv-export"
+	],
+	"publishConfig": {
+		"access": "public"
+	},
+	"type": "module",
+	"sideEffects": false,
+	"files": [
+		"dist",
+		"README.md",
+		"LICENSE"
+	],
+	"main": "./dist/index.cjs",
+	"module": "./dist/index.js",
+	"types": "./dist/index.d.ts",
+	"exports": {
+		".": {
+			"import": {
+				"types": "./dist/index.d.ts",
+				"default": "./dist/index.js"
+			},
+			"require": {
+				"types": "./dist/index.d.cts",
+				"default": "./dist/index.cjs"
+			}
+		}
+	},
+	"dependencies": {
+		"@tailwolf-ui/flex-table": "workspace:^"
+	},
+	"peerDependencies": {
+		"react": "^18.0.0 || ^19.0.0",
+		"react-dom": "^18.0.0 || ^19.0.0"
+	},
+	"engines": {
+		"node": ">=20.0.0"
+	},
+	"scripts": {
+		"build": "tsup",
+		"typecheck": "tsc --noEmit",
+		"check:pkg": "publint && pnpm pack && attw table-to-cards-*.tgz && rm -f table-to-cards-*.tgz"
+	}
 }
