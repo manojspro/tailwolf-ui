@@ -40,6 +40,8 @@ Drop TailWolf in standalone—or **pair it effortlessly alongside** Radix UI, sh
 | [`@tailwolf-ui/hero-backdrop`](./packages/hero-backdrop)       | `hero-backdrop`    | `4.01 KB`     | `0`                           | 7 composable pure-CSS GPU hero background layers (Beams, Lamp, Aurora, Shooting Stars, Mesh, Orbit, Grain), 12 palettes & 0% off-screen pause. [Playground](https://tailwolf.pages.dev/components/hero-backdrop)                      |
 | [`@tailwolf-ui/aura-card`](./packages/aura-card)               | `aura-card`        | `3.63 KB`     | `0`                           | Pure-CSS Spotlight, standalone BorderBeam, 3D Tilt + Glare, Holographic Foil, Glassmorphism & accessible 3D FlipCard (12 palettes, 0 mouse-move re-renders). [Playground](https://tailwolf.pages.dev/components/aura-card)            |
 | [`@tailwolf-ui/aura-text`](./packages/aura-text)               | `aura-text`        | `4.41 KB`     | `0`                           | 7 SEO-safe pure-CSS text & counter components: BlurReveal, WordFlip, TextScramble, TypeCycle, ShimmerText, NumberReel ($/₹) & urgent-alarm CountdownReel (12 palettes). [Playground](https://tailwolf.pages.dev/components/aura-text) |
+| [`@tailwolf-ui/flex-table`](./packages/flex-table)             | `0.1.0`            | **`8.26 KB`** | `0`                           | Container-query responsive data table auto-morphing into mobile cards: sort, Mobile Sort Bar, filter pills, bulk select, expand, pagination, shadows & formula-safe CSV export (6 variants × 12 palettes)   |
+| [`flex-table`](./packages/flex-table-alias)                    | `0.1.0`            | **`0.07 KB`** | `@tailwolf-ui/flex-table`      | Short-name npm alias re-exporting `@tailwolf-ui/flex-table` with zero duplicated code |
 
 ---
 
