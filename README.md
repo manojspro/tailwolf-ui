@@ -43,6 +43,8 @@ Drop TailWolf in standalone—or **pair it effortlessly alongside** Radix UI, sh
 | [`@tailwolf-ui/flex-table`](./packages/flex-table)             | `0.1.0`            | **`8.26 KB`** | `0`                           | Container-query responsive data table auto-morphing into mobile cards: sort, Mobile Sort Bar, filter pills, bulk select, expand, pagination, shadows & formula-safe CSV export (6 variants × 12 palettes)                             |
 | [`table-to-cards`](./packages/flex-table-alias)                | `0.1.0`            | **`0.07 KB`** | `@tailwolf-ui/flex-table`     | Short-name npm alias re-exporting `@tailwolf-ui/flex-table` with zero duplicated code                                                                                                                                                 |
 
+| [`@tailwolf-ui/aura-mascot`](./packages/aura-mascot) | `0.1.0` | **`4.74 KB`** | `0` | 7 pure-SVG animated mascots (`wolf`, `tiger`, `owl`, `bot`, `cat`, `ghost`, `orb`), 9 moods, `rAF` eye-tracking, password-peek & speech bubbles (alias: `aura-mascot`) |
+
 ---
 
 ## The 5 TailWolf Packs (Roadmap)
