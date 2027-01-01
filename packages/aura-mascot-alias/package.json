@@ -1,6 +1,6 @@
 {
 	"name": "aura-mascot",
-	"version": "0.1.0",
+	"version": "1.0.0",
 	"description": "Convenient alias for @tailwolf-ui/aura-mascot — Lightweight (<6 KB) React + Tailwind pure-SVG animated mascots with eye-tracking & password-peek. 0 deps.",
 	"license": "MIT",
 	"author": "Manoj <https://github.com/manojspro>",

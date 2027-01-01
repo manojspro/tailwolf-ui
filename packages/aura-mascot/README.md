@@ -68,11 +68,11 @@ export function LoginMascot({
 
 ## Honest Bundle Comparison
 
-| Package | Approx. Runtime Size | Dependencies | Cursor Eye-Tracking |
-| :--- | :---: | :---: | :--- |
-| `@tailwolf-ui/aura-mascot` | **4.74 KB** min+gzip | `0` | Built-in (`rAF` + CSS vars, 0 re-renders) |
-| Lottie (`lottie-react`) | ~60–150 KB | JSON runtime | Manual |
-| Rive (`@rive-app/react-canvas`) | ~150–400 KB | WASM runtime | State-machine driven |
+| Package                         | Approx. Runtime Size | Dependencies | Cursor Eye-Tracking                       |
+| :------------------------------ | :------------------: | :----------: | :---------------------------------------- |
+| `@tailwolf-ui/aura-mascot`      | **4.74 KB** min+gzip |     `0`      | Built-in (`rAF` + CSS vars, 0 re-renders) |
+| Lottie (`lottie-react`)         |      ~60–150 KB      | JSON runtime | Manual                                    |
+| Rive (`@rive-app/react-canvas`) |     ~150–400 KB      | WASM runtime | State-machine driven                      |
 
 ## License
 
