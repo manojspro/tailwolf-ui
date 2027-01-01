@@ -1,6 +1,6 @@
 {
 	"name": "@tailwolf-ui/flex-table",
-	"version": "0.1.0",
+	"version": "1.0.0",
 	"description": "Lightweight (<8.5 KB) React + Tailwind table auto-morphing into mobile cards: sort, filter, sticky headers, CSV export, pagination & bulk select.",
 	"license": "MIT",
 	"author": "Manoj <https://github.com/manojspro>",

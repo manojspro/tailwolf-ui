@@ -36,6 +36,6 @@
 		"vitest": "^5.1.2"
 	},
 	"dependencies": {
-		"@tailwolf-ui/flex-table": "0.1.0"
+		"@tailwolf-ui/flex-table": "1.0.0"
 	}
 }

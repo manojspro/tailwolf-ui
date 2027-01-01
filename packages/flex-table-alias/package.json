@@ -1,6 +1,6 @@
 {
 	"name": "table-to-cards",
-	"version": "0.1.0",
+	"version": "1.0.0",
 	"description": "Convenient alias for @tailwolf-ui/flex-table — Lightweight (<8.5 KB) React + Tailwind table auto-morphing into mobile cards. 0 deps.",
 	"license": "MIT",
 	"author": "Manoj <https://github.com/manojspro>",
