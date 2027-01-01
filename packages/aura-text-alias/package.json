@@ -1,6 +1,6 @@
 {
 	"name": "aura-text",
-	"version": "0.1.0",
+	"version": "1.0.0",
 	"description": "Convenient alias for @tailwolf-ui/aura-text — Lightweight (<4.5 KB) SEO-safe React + Tailwind text animations, Odometer & Alarm Countdown. 0 deps.",
 	"license": "MIT",
 	"author": "Manoj <https://github.com/manojspro>",

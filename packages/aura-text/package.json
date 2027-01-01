@@ -1,6 +1,6 @@
 {
 	"name": "@tailwolf-ui/aura-text",
-	"version": "0.1.0",
+	"version": "1.0.0",
 	"description": "Lightweight (<4.5 KB) SEO-safe React + Tailwind text & counter pack: Blur Reveal, Word Flip, Scramble, Shimmer, Odometer & Alarm Countdown. 0 deps.",
 	"license": "MIT",
 	"author": "Manoj <https://github.com/manojspro>",
