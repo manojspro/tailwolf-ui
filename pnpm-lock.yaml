@@ -278,6 +278,27 @@ importers:
         specifier: ^18.0.0 || ^19.0.0
         version: 19.3.1(react@19.3.1)
 
+  packages/aura-text:
+    dependencies:
+      react:
+        specifier: ^18.0.0 || ^19.0.0
+        version: 19.3.1
+      react-dom:
+        specifier: ^18.0.0 || ^19.0.0
+        version: 19.3.1(react@19.3.1)
+
+  packages/aura-text-alias:
+    dependencies:
+      '@tailwolf-ui/aura-text':
+        specifier: workspace:^
+        version: link:../aura-text
+      react:
+        specifier: ^18.0.0 || ^19.0.0
+        version: 19.3.1
+      react-dom:
+        specifier: ^18.0.0 || ^19.0.0
+        version: 19.3.1(react@19.3.1)
+
   packages/hero-backdrop:
     dependencies:
       react:

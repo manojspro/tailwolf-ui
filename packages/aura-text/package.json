@@ -1,0 +1,74 @@
+{
+	"name": "@tailwolf-ui/aura-text",
+	"version": "0.1.0",
+	"description": "Lightweight (<4.5 KB) SEO-safe React + Tailwind text & counter pack: Blur Reveal, Word Flip, Scramble, Shimmer, Odometer & Alarm Countdown. 0 deps.",
+	"license": "MIT",
+	"author": "Manoj <https://github.com/manojspro>",
+	"homepage": "https://tailwolf.pages.dev/components/aura-text",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/manojspro/tailwolf-ui.git",
+		"directory": "packages/aura-text"
+	},
+	"bugs": {
+		"url": "https://github.com/manojspro/tailwolf-ui/issues"
+	},
+	"keywords": [
+		"tailwolf",
+		"tailwind",
+		"react",
+		"nextjs",
+		"text-animation",
+		"aura-text",
+		"blur-reveal",
+		"word-flip",
+		"text-scramble",
+		"typewriter",
+		"shimmer-text",
+		"odometer",
+		"number-counter",
+		"countdown",
+		"shadcn"
+	],
+	"publishConfig": {
+		"access": "public"
+	},
+	"type": "module",
+	"sideEffects": false,
+	"files": [
+		"dist",
+		"README.md",
+		"LICENSE"
+	],
+	"main": "./dist/index.cjs",
+	"module": "./dist/index.js",
+	"types": "./dist/index.d.ts",
+	"exports": {
+		".": {
+			"import": {
+				"types": "./dist/index.d.ts",
+				"default": "./dist/index.js"
+			},
+			"require": {
+				"types": "./dist/index.d.cts",
+				"default": "./dist/index.cjs"
+			}
+		}
+	},
+	"peerDependencies": {
+		"react": "^18.0.0 || ^19.0.0",
+		"react-dom": "^18.0.0 || ^19.0.0"
+	},
+	"engines": {
+		"node": ">=20.0.0"
+	},
+	"scripts": {
+		"build": "tsup",
+		"dev": "tsup --watch",
+		"typecheck": "tsc --noEmit",
+		"test": "vitest run",
+		"test:watch": "vitest",
+		"test:coverage": "vitest run --coverage",
+		"check:pkg": "publint && pnpm pack && attw tailwolf-ui-aura-text-*.tgz && rm -f tailwolf-ui-aura-text-*.tgz"
+	}
+}
