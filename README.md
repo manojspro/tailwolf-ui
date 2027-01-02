@@ -45,6 +45,10 @@ Drop TailWolf in standalone—or **pair it effortlessly alongside** Radix UI, sh
 
 | [`@tailwolf-ui/aura-mascot`](./packages/aura-mascot) | `0.1.0` | **`4.74 KB`** | `0` | 7 pure-SVG animated mascots (`wolf`, `tiger`, `owl`, `bot`, `cat`, `ghost`, `orb`), 9 moods, `rAF` eye-tracking, password-peek & speech bubbles (alias: `aura-mascot`) |
 
+| [`@tailwolf-ui/day-time-picker`](./packages/day-time-picker) | `0.1.0` | **`8.32 KB`** | `0` | Zero-dependency Single Date, Dual-Month DateRange & 12h/24h Time Picker with SaaS presets, Indian FY helper, booking constraints, keyboard grid & native `Intl` (6 variants × 12 palettes × 5 shadows) |
+
+| [`day-time-picker`](./packages/day-time-picker-alias) | `0.1.0` | **`0.07 KB`** | `@tailwolf-ui/day-time-picker` | Short-name npm alias re-exporting `@tailwolf-ui/day-time-picker` with zero duplicated code |
+
 ---
 
 ## The 5 TailWolf Packs (Roadmap)

@@ -1,7 +1,7 @@
 {
 	"name": "day-time-picker",
 	"version": "0.1.0",
-	"description": "Convenient alias for @tailwolf-ui/day-time-picker — Lightweight (<7.5 KB) React + Tailwind Date, DateRange & Time Picker with presets. 0 deps.",
+	"description": "Convenient alias for @tailwolf-ui/day-time-picker — Lightweight (<8.5 KB) React + Tailwind Date, DateRange & Time Picker with presets. 0 deps.",
 	"license": "MIT",
 	"author": "Manoj <https://github.com/manojspro>",
 	"homepage": "https://tailwolf.pages.dev/components/day-time-picker",
