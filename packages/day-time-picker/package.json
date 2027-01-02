@@ -1,6 +1,6 @@
 {
 	"name": "@tailwolf-ui/day-time-picker",
-	"version": "0.1.0",
+	"version": "1.0.0",
 	"description": "Lightweight (<8.5 KB) React + Tailwind Date, DateRange & Time Picker: dual calendars, 12h/24h time, presets, keyboard nav & native Intl. 0 deps.",
 	"license": "MIT",
 	"author": "Manoj <https://github.com/manojspro>",
